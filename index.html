@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Preetika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky-layer">
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+    <div class="moon-glow"></div>
+    <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+    <div class="fireworks-layer" id="fireworksLayer" aria-hidden="true"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand-mark">For Preetika</div>
+    <div class="topbar-actions">
+      <button class="pill-button" id="musicToggle" aria-pressed="false">Music Off</button>
+      <button class="pill-button accent" id="confettiButton">Shower Love</button>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">A dreamy little universe for your day</p>
+        <h1>Happy Birthday Preetika <span class="heart-inline">&#10084;&#65039;</span></h1>
+        <p class="hero-text">
+          On this special day, I just want to tell you how lucky I feel to have you in my life.
+          You are my happiness, my smile, and my peace. Every moment with you is special and every memory with you is precious.
+        </p>
+        <div class="hero-actions">
+          <a class="main-button" href="#gifts">Open Your Surprises</a>
+          <button class="ghost-button" id="heroWishButton">Open My Secret Wish</button>
+        </div>
+        <div class="typing-note-card">
+          <p class="mini-title">Little love notes</p>
+          <p class="typing-line" id="typingLine"></p>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="dream-card">
+          <div class="dream-orbit orbit-one"></div>
+          <div class="dream-orbit orbit-two"></div>
+          <div class="portrait-frame">
+            <div class="portrait-core">
+              <span class="portrait-star star-a">&#10022;</span>
+              <span class="portrait-star star-b">&#10022;</span>
+              <span class="portrait-star star-c">&#10022;</span>
+              <div class="portrait-title">Preetika</div>
+              <p>Your smile deserves a whole sky of soft stars.</p>
+            </div>
+          </div>
+          <div class="mini-badges">
+            <span>Sweetest soul</span>
+            <span>Soft heart</span>
+            <span>Birthday girl</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gifts-section" id="gifts">
+      <div class="section-heading">
+        <p class="eyebrow">Open each one</p>
+        <h2>Cute surprises packed with love</h2>
+        <p>Tap a gift box and it opens with a tiny sweet message made for her.</p>
+      </div>
+      <div class="gift-grid">
+        <button class="gift-card" data-gift="teddy" data-message="You make my world brighter.">
+          <span class="gift-lid"></span>
+          <span class="gift-icon">&#129528;</span>
+          <span class="gift-name">Virtual Teddy Bear</span>
+          <span class="gift-message">You make my world brighter.</span>
+        </button>
+        <button class="gift-card" data-gift="bouquet" data-message="Every moment with you feels special.">
+          <span class="gift-lid"></span>
+          <span class="gift-icon">&#128144;</span>
+          <span class="gift-name">Bouquet</span>
+          <span class="gift-message">Every moment with you feels special.</span>
+        </button>
+        <button class="gift-card" data-gift="chocolates" data-message="You are my favorite person.">
+          <span class="gift-lid"></span>
+          <span class="gift-icon">&#127851;</span>
+          <span class="gift-name">Chocolates</span>
+          <span class="gift-message">You are my favorite person.</span>
+        </button>
+        <button class="gift-card" data-gift="letters" data-message="May your smile always stay this beautiful.">
+          <span class="gift-lid"></span>
+          <span class="gift-icon">&#128140;</span>
+          <span class="gift-name">Love Letters</span>
+          <span class="gift-message">May your smile always stay this beautiful.</span>
+        </button>
+        <button class="gift-card wide" data-gift="moon" data-message="My favorite wish is simply more moments with you.">
+          <span class="gift-lid"></span>
+          <span class="gift-icon">&#127769;&#10024;</span>
+          <span class="gift-name">Moon And Stars Gift</span>
+          <span class="gift-message">My favorite wish is simply more moments with you.</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="reasons-section">
+      <div class="section-heading">
+        <p class="eyebrow">Forever list</p>
+        <h2>100 reasons why I adore you</h2>
+        <p>A tiny wall of sweet things, because one or two reasons could never be enough.</p>
+      </div>
+      <div class="reasons-grid" id="reasonsGrid"></div>
+    </section>
+
+    <section class="timeline-section">
+      <div class="section-heading">
+        <p class="eyebrow">Our little story</p>
+        <h2>Memories that feel warm forever</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card">
+          <span class="timeline-dot"></span>
+          <h3>The day we met</h3>
+          <p>The world felt ordinary until your presence made it softer, brighter, and somehow full of possibility.</p>
+        </article>
+        <article class="timeline-card">
+          <span class="timeline-dot"></span>
+          <h3>Our special moments</h3>
+          <p>Every laugh, every little talk, and every memory with you became something I keep close to my heart.</p>
+        </article>
+        <article class="timeline-card">
+          <span class="timeline-dot"></span>
+          <h3>Your birthday celebration</h3>
+          <p>Today is a reminder that someone truly precious was born, and the universe became kinder because of it.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="game-section">
+      <div class="section-heading">
+        <p class="eyebrow">Tiny playtime</p>
+        <h2>Catch the hearts, birthday girl</h2>
+        <p>Press start, tap the floating hearts, and fill the love meter before time runs out.</p>
+      </div>
+      <div class="game-shell">
+        <div class="game-topbar">
+          <div class="game-stat">Score: <strong id="scoreValue">0</strong></div>
+          <div class="game-stat">Time: <strong id="timeValue">20</strong>s</div>
+          <button class="main-button small" id="startGameButton">Start Game</button>
+        </div>
+        <div class="game-board" id="gameBoard">
+          <div class="game-message" id="gameMessage">Collect 12 hearts to unlock a sparkly ending.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wish-section">
+      <div class="wish-card-large">
+        <p class="eyebrow">One more thing</p>
+        <h2>A wish wrapped in all my feelings</h2>
+        <p>
+          I wish your life is filled with endless smiles, love, success, and all the happiness in the world.
+          Thank you for being part of my life. I promise to always care for you, support you, and make you smile whenever I can.
+        </p>
+        <button class="main-button" id="secretWishButton">Open My Secret Wish</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="overlay" id="secretOverlay" aria-hidden="true">
+    <div class="overlay-inner">
+      <button class="close-button" id="closeOverlayButton" aria-label="Close secret wish">&times;</button>
+      <p class="eyebrow">For Preetika, with all my heart</p>
+      <h2>My Secret Wish</h2>
+      <p>
+        Preetika, happy birthday once again, gorgeous. I hope life keeps giving you soft mornings,
+        peaceful nights, brave dreams, and reasons to smile without holding back.
+        You are one of the sweetest parts of my world, and loving your happiness feels natural to me.
+        No matter where life goes, I will always wish for your heart to feel safe, cherished, and deeply loved.
+      </p>
+      <p>
+        If I could gift you anything, it would be a life where your eyes never lose their sparkle,
+        your heart never doubts its worth, and your days always carry the warmth you bring into mine.
+      </p>
+      <button class="main-button" id="overlayCelebrateButton">Light Up The Sky</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
